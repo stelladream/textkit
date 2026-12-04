@@ -10,4 +10,5 @@ def is_palindrome(text: str) -> bool:
     >>> is_palindrome("다시 합창합시다")
     True
     """
-    return text == text[::-1]
+    normalized = "".join(ch.lower() for ch in text if ch.isalnum())
+    return normalized == normalized[::-1]
